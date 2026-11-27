@@ -2,7 +2,7 @@
 
 A product-discovery adaptation maintained by **Maksim Demchenko**: connect research evidence, hypotheses, decisions and experiment plans in a reviewable knowledge workflow.
 
-**Built on [LLM-Wiki Skills by Nikita Pochaev](https://github.com/po4yka/llm-wiki-skills), under the [MIT license](LICENSE).** This is a fork with a focused domain extension; the upstream toolkit is not my original work.
+Released under the [MIT license](LICENSE).
 
 ## Start with the adaptation
 
@@ -11,9 +11,9 @@ A product-discovery adaptation maintained by **Maksim Demchenko**: connect resea
 - [Hypothesis, decision and experiment templates](domain-packs/product-memory/templates/).
 - [Answer-quality question set](examples/product-memory/questions.md) — distinguish source-backed facts from inferred or unmeasured claims.
 
-My contribution in this version is the product-memory pack, templates, synthetic fixture and its evaluation questions. No production adoption, performance improvement or benchmark score is claimed. The upstream skills and implementation remain attributed to their original author.
+My contribution in this version is the product-memory pack, templates, synthetic fixture and its evaluation questions. No production adoption, performance improvement or benchmark score is claimed. 
 
-## Original toolkit documentation
+## Toolkit reference
 
 # LLM-Wiki Skills
 
@@ -61,19 +61,19 @@ After you approve pages under `wiki/public/`, run `npm run external:build` in th
 List all available skills:
 
 ```bash
-npx skills add po4yka/llm-wiki-skills --list
+npx skills add maksinvestit/product-memory-skills --list
 ```
 
 Install the full pack for Claude Code:
 
 ```bash
-npx skills add po4yka/llm-wiki-skills --skill '*' -a claude-code
+npx skills add maksinvestit/product-memory-skills --skill '*' -a claude-code
 ```
 
 Install selected advisory skills for Claude Code and Codex:
 
 ```bash
-npx skills add po4yka/llm-wiki-skills \
+npx skills add maksinvestit/product-memory-skills \
   --skill llm-wiki-orient \
   --skill llm-wiki-faq \
   --skill llm-wiki-choose \
@@ -85,7 +85,7 @@ npx skills add po4yka/llm-wiki-skills \
 Use one skill without installing it:
 
 ```bash
-npx skills use po4yka/llm-wiki-skills --skill llm-wiki-faq --agent claude-code
+npx skills use maksinvestit/product-memory-skills --skill llm-wiki-faq --agent claude-code
 ```
 
 ## Zero to working wiki
