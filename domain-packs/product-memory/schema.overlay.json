@@ -1,0 +1,42 @@
+{
+  "$schema": "../../templates/schemas/domain-pack.schema.json",
+  "name": "product-memory",
+  "version": "0.1.0",
+  "description": "Evidence-to-decision memory for product discovery, experiments and AI product evaluation.",
+  "core_types": [
+    "source",
+    "entity",
+    "concept",
+    "comparison",
+    "synthesis",
+    "query",
+    "report"
+  ],
+  "domain_type_mappings": {
+    "research-insight": "concept",
+    "product-hypothesis": "concept",
+    "product-decision": "synthesis",
+    "experiment-plan": "report",
+    "metric-contract": "concept"
+  },
+  "recommended_tags": [
+    "product",
+    "discovery",
+    "decision",
+    "experiment",
+    "metrics"
+  ],
+  "stale_policy": {
+    "product-hypothesis": "review when new evidence arrives or before prioritisation",
+    "experiment-plan": "review before launch; do not convert planned outcomes to observations",
+    "metric-contract": "review when tracking or denominators change"
+  },
+  "recommended_skills": [
+    "wiki-ingest",
+    "wiki-query",
+    "wiki-lint",
+    "llm-wiki-provenance",
+    "llm-wiki-adr-memory",
+    "llm-wiki-eval"
+  ]
+}

@@ -1,0 +1,1 @@
+Product-memory domain adaptation: input research evidence and product questions; output traceable hypotheses, decisions and experiment plans; acceptance: core schema preserved, synthetic fixture lints cleanly, no fabricated outcomes, upstream MIT attribution retained.

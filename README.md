@@ -1,3 +1,20 @@
+# Product Memory Skills
+
+A product-discovery adaptation maintained by **Maksim Demchenko**: connect research evidence, hypotheses, decisions and experiment plans in a reviewable knowledge workflow.
+
+**Built on [LLM-Wiki Skills by Nikita Pochaev](https://github.com/po4yka/llm-wiki-skills), under the [MIT license](LICENSE).** This is a fork with a focused domain extension; the upstream toolkit is not my original work.
+
+## Start with the adaptation
+
+- [Product Memory domain pack](domain-packs/product-memory/pack.md) — workflow, type mappings and boundaries.
+- [Synthetic worked example](examples/product-memory/README.md) — evidence → hypothesis → decision → experiment.
+- [Hypothesis, decision and experiment templates](domain-packs/product-memory/templates/).
+- [Answer-quality question set](examples/product-memory/questions.md) — distinguish source-backed facts from inferred or unmeasured claims.
+
+My contribution in this version is the product-memory pack, templates, synthetic fixture and its evaluation questions. No production adoption, performance improvement or benchmark score is claimed. The upstream skills and implementation remain attributed to their original author.
+
+## Original toolkit documentation
+
 # LLM-Wiki Skills
 
 <p align="center">

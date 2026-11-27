@@ -43,6 +43,7 @@ Profiles are not automatic migrations. They are reviewable instructions for `llm
 
 | Pack | Use case | Overlay | Profile |
 | --- | --- | --- | --- |
+| `product-memory` | Product discovery, decisions and experiment memory. | `product-memory/schema.overlay.json` | templates in pack |
 | `personal-second-brain` | Personal research, notes and durable synthesis. | `personal-second-brain/schema.overlay.json` | `personal-second-brain/profile.json` |
 | `codebase-docs` | Agent-readable repository documentation. | `codebase-docs/schema.overlay.json` | `codebase-docs/profile.json` |
 | `research-papers` | Literature review and paper synthesis. | `research-papers/schema.overlay.json` | `research-papers/profile.json` |
