@@ -1,6 +1,6 @@
 # Product Memory domain pack
 
-Adaptation by Maksim Demchenko, built on the MIT-licensed [LLM-Wiki Skills](https://github.com/po4yka/llm-wiki-skills) by Nikita Pochaev.
+Product-memory adaptation maintained by Maksim Demchenko. [MIT license](../../LICENSE).
 
 ## Jobs
 
@@ -63,4 +63,4 @@ Evaluate on real questions: can a reviewer recover why a decision was made, find
 
 ## Sharing boundary
 
-Keep customer interviews, internal metrics and private strategy out of public examples. This pack includes synthetic data only. Preserve upstream attribution and license when redistributing the toolkit.
+Keep customer interviews, internal metrics and private strategy out of public examples. This pack includes synthetic data only. Preserve the copyright and permission notice in the MIT license when redistributing the toolkit.
